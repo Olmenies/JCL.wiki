@@ -1,0 +1,1 @@
+Simply use LRECL=X in your DCB
